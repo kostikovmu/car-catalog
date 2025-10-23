@@ -1,0 +1,20 @@
+[
+  { "id": 1, "make": "Toyota", "model": "Camry", "year": 2020 },
+  { "id": 2, "make": "BMW", "model": "X5", "year": 2019 },
+  { "id": 3, "make": "Mercedes-Benz", "model": "E-Class", "year": 2021 },
+  { "id": 4, "make": "Audi", "model": "A4", "year": 2020 },
+  { "id": 5, "make": "Honda", "model": "Accord", "year": 2019 },
+  { "id": 6, "make": "Ford", "model": "Mustang", "year": 2021 },
+  { "id": 7, "make": "Tesla", "model": "Model 3", "year": 2022 },
+  { "id": 8, "make": "Porsche", "model": "911", "year": 2020 },
+  { "id": 9, "make": "Chevrolet", "model": "Corvette", "year": 2021 },
+  { "id": 10, "make": "Nissan", "model": "Altima", "year": 2020 },
+  { "id": 11, "make": "Volkswagen", "model": "Golf", "year": 2019 },
+  { "id": 12, "make": "Mazda", "model": "CX-5", "year": 2021 },
+  { "id": 13, "make": "Lexus", "model": "RX", "year": 2020 },
+  { "id": 14, "make": "Hyundai", "model": "Elantra", "year": 2022 },
+  { "id": 15, "make": "Kia", "model": "Sportage", "year": 2021 },
+  { "id": 16, "make": "Subaru", "model": "Outback", "year": 2020 },
+  { "id": 17, "make": "Jeep", "model": "Wrangler", "year": 2021 },
+  { "id": 18, "make": "Volvo", "model": "XC90", "year": 2020 }
+]
