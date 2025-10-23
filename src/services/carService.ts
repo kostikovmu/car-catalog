@@ -1,9 +1,12 @@
 import axios from 'axios'
 import type { Car, ExtendedCarInfo, ApiResponse } from '@/types/car'
-import carsData from '@/data/cars.json'
-import mockData from '@/data/mockData.json'
-import fallbackImages from '@/data/fallbackImages.json'
+import carsDataJson from '@/data/cars.json'
+import mockDataJson from '@/data/mockData.json'
+import fallbackImagesJson from '@/data/fallbackImages.json'
 
+const carsData = carsDataJson as Car[];
+const mockData = mockDataJson as Record<string, ExtendedCarInfo>;
+const fallbackImages = fallbackImagesJson as Record<string, string> ;
 
 
 export const carService = {
